@@ -1,0 +1,6 @@
+<h1 style="margin-left: 16px;">Trending Movies</h1>
+<div class="movies-container">
+  @for (movie of movieList(); track movie.id) {
+    <app-card [movie]="movie" (clicked)="movieSelected.emit(movie)"></app-card>
+  }
+</div>

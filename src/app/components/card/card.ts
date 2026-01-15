@@ -1,5 +1,6 @@
-import { Component } from "@angular/core";
+import { Component, computed, input, output, signal } from "@angular/core";
 import { MatCardModule } from '@angular/material/card';
+import { MovieBasicDetails } from "../../data-models/movie-models";
 
 @Component({
   selector: "app-card",
@@ -8,5 +9,6 @@ import { MatCardModule } from '@angular/material/card';
   imports: [MatCardModule]
 })
 export class Card {
-
+  movie = input<MovieBasicDetails>();
+  clicked = output();
 }

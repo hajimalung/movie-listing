@@ -1,1 +1,11 @@
-card works!!
+<mat-card class="movie-card" (click)="clicked.emit()">
+  <mat-card-header>
+    <mat-card-title>{{ movie()?.title }}</mat-card-title>
+  </mat-card-header>
+  <img mat-card-image [src]="movie()?.poster_path" alt="{{ movie()?.title }}" />
+  <mat-card-content>
+    <p class="storyline">
+      {{ movie()?.storyline }}
+    </p>
+  </mat-card-content>
+</mat-card>
