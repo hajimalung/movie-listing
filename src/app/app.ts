@@ -15,5 +15,6 @@ export class App {
 
   onMovieSelected($event: MovieBasicDetails) {
     console.log('Selected movie:', $event);
+    window.dispatchEvent(new CustomEvent('movieSelected', { detail: $event }));
   }
 }
